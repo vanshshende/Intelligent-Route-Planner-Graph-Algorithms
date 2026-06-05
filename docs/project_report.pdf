@@ -1,0 +1,138 @@
+# Intelligent Route Planner Using Graph Algorithms
+
+## Abstract
+
+The Intelligent Route Planner is a graph-based route optimization system developed using Data Structures and Algorithms. The project finds the shortest path between locations using Dijkstra's Algorithm. The system models locations as nodes and roads as weighted edges and provides route optimization through graph traversal techniques.
+
+--------------------------------------------------
+
+## Objective
+
+To design and implement a route planning system that computes the shortest path between two locations using graph algorithms.
+
+--------------------------------------------------
+
+## Problem Statement
+
+Finding the shortest route between locations is an important problem in transportation systems, navigation applications, logistics networks, and delivery services.
+
+This project solves the shortest path problem using graph-based algorithms.
+
+--------------------------------------------------
+
+## Technologies Used
+
+Programming Language:
+Python
+
+Libraries:
+- NetworkX
+- Matplotlib
+
+Data Structures:
+- Graph
+- Adjacency List
+- Queue
+- Priority Queue
+
+Algorithms:
+- BFS
+- DFS
+- Dijkstra Algorithm
+
+--------------------------------------------------
+
+## System Architecture
+
+User Input
+      |
+      V
+Graph Creation
+      |
+      V
+Adjacency List
+      |
+      V
+Dijkstra Algorithm
+      |
+      V
+Shortest Path
+      |
+      V
+Route Summary
+      |
+      V
+Visualization
+
+--------------------------------------------------
+
+## Implementation
+
+Step 1:
+Create graph using adjacency list.
+
+Step 2:
+Add nodes and weighted edges.
+
+Step 3:
+Implement BFS traversal.
+
+Step 4:
+Implement DFS traversal.
+
+Step 5:
+Implement Dijkstra Algorithm.
+
+Step 6:
+Reconstruct shortest path.
+
+Step 7:
+Generate route summary.
+
+Step 8:
+Visualize graph using NetworkX.
+
+--------------------------------------------------
+
+## Sample Execution
+
+Source:
+A
+
+Destination:
+F
+
+Shortest Path:
+
+A -> C -> D -> F
+
+Distance:
+
+10 km
+
+--------------------------------------------------
+
+## Results
+
+The project successfully computes shortest routes using Dijkstra's Algorithm and demonstrates graph traversal using BFS and DFS.
+
+The graph visualization helps users understand the network structure and route optimization process.
+
+--------------------------------------------------
+
+## Learning Outcomes
+
+1. Graph Data Structures
+2. Adjacency List Representation
+3. BFS Traversal
+4. DFS Traversal
+5. Dijkstra Algorithm
+6. Priority Queue and Min Heap
+7. Route Optimization Techniques
+8. Graph Visualization
+
+--------------------------------------------------
+
+## Conclusion
+
+The Intelligent Route Planner successfully demonstrates the application of graph algorithms in solving real-world route optimization problems. The project provides a practical implementation of DSA concepts and serves as a useful portfolio project for software development and algorithm-focused roles.

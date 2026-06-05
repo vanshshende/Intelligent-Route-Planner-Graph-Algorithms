@@ -1,0 +1,125 @@
+# Algorithm Explanation
+
+## 1. Graph
+
+The road network is represented as a graph.
+
+Locations are represented as nodes (vertices).
+
+Roads are represented as edges.
+
+Example:
+
+A ---- B
+|      |
+|      |
+C ---- D
+
+Graph G(V,E)
+
+Where:
+
+V = Vertices (Locations)
+
+E = Edges (Roads)
+
+--------------------------------------------------
+
+## 2. Adjacency List
+
+The graph is stored using an adjacency list.
+
+Example:
+
+A -> (B,5), (C,3)
+
+B -> (A,5), (D,4)
+
+C -> (A,3), (D,2)
+
+Advantages:
+
+- Memory Efficient
+- Fast Traversal
+- Suitable for Sparse Graphs
+
+--------------------------------------------------
+
+## 3. Breadth First Search (BFS)
+
+BFS traverses the graph level by level.
+
+Uses Queue Data Structure.
+
+Applications:
+
+- Graph Traversal
+- Reachability Checking
+- Shortest Path in Unweighted Graphs
+
+Time Complexity:
+
+O(V + E)
+
+--------------------------------------------------
+
+## 4. Depth First Search (DFS)
+
+DFS explores a path completely before backtracking.
+
+Uses Recursion or Stack.
+
+Applications:
+
+- Graph Traversal
+- Connectivity Checking
+- Path Exploration
+
+Time Complexity:
+
+O(V + E)
+
+--------------------------------------------------
+
+## 5. Dijkstra's Algorithm
+
+Dijkstra's Algorithm finds the shortest path between two nodes.
+
+The algorithm uses:
+
+- Priority Queue
+- Min Heap
+
+Working:
+
+1. Start from source node
+2. Assign distance 0 to source
+3. Assign infinity to all other nodes
+4. Repeatedly choose node with minimum distance
+5. Update neighboring distances
+6. Continue until destination is reached
+
+Time Complexity:
+
+O((V + E) log V)
+
+--------------------------------------------------
+
+## Data Structures Used
+
+1. Graph
+2. Adjacency List
+3. Queue
+4. Stack (Recursive DFS)
+5. Priority Queue
+6. Min Heap
+
+--------------------------------------------------
+
+## Algorithms Used
+
+1. BFS
+2. DFS
+3. Dijkstra's Algorithm
+
+These algorithms help in finding and optimizing routes between locations.
